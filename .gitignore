@@ -1,0 +1,6 @@
+.env 
+*.txt
+!test3.txt
+temp/
+main.py
+styel.css
